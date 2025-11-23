@@ -1,0 +1,69 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  width: full;
+  background-color: #d9d9d9;
+  font-family: "Inter", sans-serif;
+}
+
+header > h1 {
+  background-color: #000000;
+  color: #ffffff;
+  font-size: 24px;
+  padding: 20px;
+  font-weight: 400;
+}
+
+.main_content{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 25px;
+}
+
+.search_area{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.input_text{
+    width: 1300px;
+    height: 40px;
+    border: 1px solid black;
+}
+
+.search_button{
+    width: 150px;
+    height: 40px;
+    background-color: #000000;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.sort_buttons{
+    display: flex;
+    justify-content: space-between;
+}
+
+.btn{
+    width: 200px;
+    height: 40px;
+    background-color: #000000;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+table{
+    border-collapse: collapse;
+} 
+
+thead td, tbody td{
+    border: 1px solid black;
+    padding: 10px;
+}
+
